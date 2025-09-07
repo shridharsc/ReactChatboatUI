@@ -1,0 +1,137 @@
+/* AuthPage.css */
+body {
+  min-height: 100vh;
+  margin: 0;
+  /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* background: rgba(255, 255, 255, 0.15); */
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 2.5rem 2rem;
+  width: 350px;
+  max-width: 90vw;
+  margin: 2rem auto;
+  animation: fadeIn 0.8s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.auth-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.auth-input {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.8);
+  color: #333;
+  transition: background 0.2s;
+}
+
+.auth-input:focus {
+  background: rgba(255,255,255,1);
+  box-shadow: 0 0 0 2px #667eea;
+}
+
+.auth-btn {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.auth-btn:hover {
+  background: linear-gradient(90deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-2px) scale(1.02);
+}
+
+.auth-divider {
+  text-align: center;
+  color: #bbb;
+  margin: 1.2rem 0 0.5rem 0;
+  font-size: 0.95rem;
+  position: relative;
+}
+
+.auth-divider::before, .auth-divider::after {
+  content: '';
+  display: inline-block;
+  width: 40%;
+  height: 1px;
+  background: #ddd;
+  vertical-align: middle;
+  margin: 0 0.5rem;
+}
+
+.google-btn {
+  background: #fff;
+  color: #444;
+  border: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.7rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.google-btn:hover {
+  box-shadow: 0 2px 8px rgba(100,100,100,0.15);
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 1.2rem;
+  color: #eee;
+  font-size: 0.98rem;
+}
+
+.auth-switch a {
+  color: #fff;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-left: 0.3rem;
+  font-weight: 600;
+}
+
+@media (max-width: 500px) {
+  .auth-container {
+    padding: 2rem 1rem;
+    width: 98vw;
+  }
+}

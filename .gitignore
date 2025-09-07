@@ -1,0 +1,49 @@
+# Node modules folder (for Node.js projects)
+node_modules/
+
+# Log files
+*.log
+
+# Environment variable files
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build output folders
+dist/
+build/
+
+# Dependency directories
+jspm_packages/
+
+# Coverage directory used by testing tools
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# IDE specific files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# npm debug files
+npm-debug.log*
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Compiled source files
+*.class
+*.pyc
+*.o
+*.so
+
+# Output of dependency managers
+package-lock.json
+yarn.lock
